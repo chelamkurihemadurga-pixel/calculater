@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculater</title>
+    <style>
+        body{
+            background-color: blue;
+            text-align: center;
+            margin-top: 50px;
+        }
+        input{
+    padding:10px;
+    width:140px;
+    font-size:18px;
+    text-align:right;
+}
+        button{
+            padding:5px;
+            border:1px solid black;
+            border-radius:10px;
+            width:30px;
+        }
+        input:hover{
+            background-color: aqua;
+            color:black;
+        }
+        button:hover{
+            background-color: black;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="result" readonly><br><br>
+    <button onclick="add('7')">7</button>
+    <button onclick="add('8')">8</button>
+    <button onclick="add('9')">9</button>
+    <button onclick="add('+')">+</button>
+    <br><br>
+    <button onclick="add('4')">4</button>
+    <button onclick="add('5')">5</button>
+    <button onclick="add('6')">6</button>
+    <button onclick="add('*')">*</button>
+    <br><br>
+    <button onclick="add('3')">3</button>
+    <button onclick="add('2')">2</button>
+    <button onclick="add('1')">1</button>
+    <button onclick="add('/')">/</button>
+    <br><br>
+    <button onclick="add('0')">0</button>
+    <button onclick="clearres()">C</button>
+    <button onclick="calc()">=</button>
+   <script>
+    function add(value){
+        document.getElementById('result').value+=value;
+    }
+    function calc(){
+        let res=document.getElementById('result').value;
+        document.getElementById('result').value=eval(res);
+    }
+    function clearres(){
+        document.getElementById('result').value='';
+  
+    }
+   </script>
+
+</body>
+</html>
